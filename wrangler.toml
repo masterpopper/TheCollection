@@ -1,0 +1,6 @@
+name = "the-collection"
+compatibility_date = "2026-12-14"
+
+[assets]
+directory = "./dist"
+html_handling = "auto-trailing-slash"
